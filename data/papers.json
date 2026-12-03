@@ -695,5 +695,32 @@
     "paper_url": "https://arxiv.org/abs/2611.33710", "project_url": null, "code_url": null,
     "summary_path": "papers/2026-11-27/m2-wam-hierarchical-memory.md", "ai_quality_score": 83,
     "sources": ["https://arxiv.org/abs/2611.33710", "https://arxiv.org/html/2611.33710"]
+  },
+  {
+    "id": "arxiv:2612.04360", "doi": "10.48550/arXiv.2612.04360",
+    "title": "AnyH: One Action-Chunking Policy for Any Execution Horizon",
+    "authors": ["Guian Fang", "Hai Ci", "Mike Zheng Shou"],
+    "published_at": "2026-12-02", "added_at": "2026-12-03", "status": "arXiv preprint",
+    "paper_url": "https://arxiv.org/abs/2612.04360", "project_url": "https://enderfga.cn/AnyH/", "code_url": "https://github.com/Enderfga/AnyH",
+    "summary_path": "papers/2026-12-03/anyh-any-execution-horizon.md", "ai_quality_score": 87,
+    "sources": ["https://arxiv.org/abs/2612.04360", "https://arxiv.org/html/2612.04360", "https://enderfga.cn/AnyH/", "https://github.com/Enderfga/AnyH"]
+  },
+  {
+    "id": "arxiv:2612.04358", "doi": "10.48550/arXiv.2612.04358",
+    "title": "SomaWAM: Learning How the Body Meets the World",
+    "authors": ["Yinxi Wang", "Yiming Zhang", "Jiaming Liu", "Hao Chen", "Zeping Xi", "Zean Xi", "Yankai Shu", "Peiyuan Zhi", "Zihan Yang", "Chenyang Gu", "Sixiang Chen", "Huajie Tan", "Shanghang Zhang"],
+    "published_at": "2026-12-02", "added_at": "2026-12-03", "status": "arXiv preprint",
+    "paper_url": "https://arxiv.org/abs/2612.04358", "project_url": "https://wang-yinxi.github.io/SomaWAM/", "code_url": null,
+    "summary_path": "papers/2026-12-03/somawam-body-grounded-world-action.md", "ai_quality_score": 87,
+    "sources": ["https://arxiv.org/abs/2612.04358", "https://arxiv.org/html/2612.04358", "https://wang-yinxi.github.io/SomaWAM/"]
+  },
+  {
+    "id": "arxiv:2612.04141", "doi": "10.48550/arXiv.2612.04141",
+    "title": "Look Back, Look Ahead, Act Now: Bridging World Prediction and Robot Action",
+    "authors": ["Zuoxu Wang", "Davood Soleymanzadeh", "Minghui Zheng", "Xiao Liang"],
+    "published_at": "2026-12-02", "added_at": "2026-12-03", "status": "arXiv preprint",
+    "paper_url": "https://arxiv.org/abs/2612.04141", "project_url": "https://001-wang.github.io/GateWAM/", "code_url": null,
+    "summary_path": "papers/2026-12-03/gatewam-reliable-future-guidance.md", "ai_quality_score": 81,
+    "sources": ["https://arxiv.org/abs/2612.04141", "https://arxiv.org/html/2612.04141", "https://001-wang.github.io/GateWAM/"]
   }
 ]

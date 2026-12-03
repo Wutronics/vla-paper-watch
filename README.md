@@ -6,6 +6,9 @@
 
 | 收录日期 | 论文 | 来源 | 链接 | 一句话简介 |
 | --- | --- | --- | --- | --- |
+| 2026-12-03 | AnyH: One Action-Chunking Policy for Any Execution Horizon | arXiv 预印本（87/100） | [arXiv:2612.04360](https://arxiv.org/abs/2612.04360) · [简介](papers/2026-12-03/anyh-any-execution-horizon.md) | 单一动作块策略按运行时延迟切换执行长度，并在 Franka 延迟试验中成功 59/60 次。 |
+| 2026-12-03 | SomaWAM: Learning How the Body Meets the World | arXiv 预印本（87/100） | [arXiv:2612.04358](https://arxiv.org/abs/2612.04358) · [简介](papers/2026-12-03/somawam-body-grounded-world-action.md) | 将扭矩骨架图与身体接触关系码纳入世界动作模型，提升人形机器人移动操作表现。 |
+| 2026-12-03 | Look Back, Look Ahead, Act Now: Bridging World Prediction and Robot Action | arXiv 预印本（81/100） | [arXiv:2612.04141](https://arxiv.org/abs/2612.04141) · [简介](papers/2026-12-03/gatewam-reliable-future-guidance.md) | 以多个紧凑未来目标及可靠性门控选择动作，在 Franka 三类操作中改善成功率。 |
 | 2026-11-27 | HoloBrain-0.5 Technical Report | arXiv 技术报告（87/100） | [arXiv:2611.34449](https://arxiv.org/abs/2611.34449) · [简介](papers/2026-11-27/holobrain-05-cross-embodiment.md) | 标准化机器人运动学结构，实现多形态 VLA 的预训练与跨机迁移。 |
 | 2026-11-27 | WAtcher: Watching Ahead for Safe Robotic Manipulation with Efficient World-Action Models | arXiv 预印本（86/100） | [arXiv:2611.34124](https://arxiv.org/abs/2611.34124) · [简介](papers/2026-11-27/watcher-safe-world-action.md) | 在执行动作前预测结果并筛查风险，降低真机危险事件。 |
 | 2026-11-27 | M²-WAM: Efficient Hierarchical Memory Across Modalities and Timescales for World-Action Models | arXiv 预印本（83/100） | [arXiv:2611.33710](https://arxiv.org/abs/2611.33710) · [简介](papers/2026-11-27/m2-wam-hierarchical-memory.md) | 分离近远期视觉与动作记忆，改善长程操作并控制推理成本。 |
