@@ -722,5 +722,41 @@
     "paper_url": "https://arxiv.org/abs/2612.04141", "project_url": "https://001-wang.github.io/GateWAM/", "code_url": null,
     "summary_path": "papers/2026-12-03/gatewam-reliable-future-guidance.md", "ai_quality_score": 81,
     "sources": ["https://arxiv.org/abs/2612.04141", "https://arxiv.org/html/2612.04141", "https://001-wang.github.io/GateWAM/"]
+  },
+  {
+    "id": "arxiv:2612.06252", "doi": "10.48550/arXiv.2612.06252",
+    "title": "Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates",
+    "authors": ["Xinyue Zhu", "Shuangyu Xie", "Kaiyuan Chen", "Uksang Yoo", "Yuke Zhu", "Linxi Fan", "Spencer Huang", "Ken Goldberg"],
+    "published_at": "2026-12-03", "added_at": "2026-12-06", "status": "arXiv preprint",
+    "paper_url": "https://arxiv.org/abs/2612.06252", "project_url": "https://xinyuezhu.com/agentic-data-curation/", "code_url": "https://github.com/XinyueZhuXY/agentic-data-curation",
+    "summary_path": "papers/2026-12-06/agentic-data-curation.md", "ai_quality_score": 89,
+    "sources": ["https://arxiv.org/abs/2612.06252", "https://arxiv.org/html/2612.06252", "https://xinyuezhu.com/agentic-data-curation/", "https://github.com/XinyueZhuXY/agentic-data-curation"]
+  },
+  {
+    "id": "arxiv:2612.06147", "doi": "10.48550/arXiv.2612.06147",
+    "title": "LoopEngine: Recursive Self-Improvement of Generalist Robot Policies from Deployment Rollouts",
+    "authors": ["Bofang Jia", "Runxu He", "Xinyang Song", "Fengyin Ke", "Jingbo Gao", "Qi Zhang", "Wei Xiao", "Zhenyu Wu", "Haichao Liu", "Haoqian Wang", "Shizhe Zhang", "Jingsong Liang", "Yingqi Zheng", "Peizhi Tang", "Minghui Lin", "Yuquan Xue", "Xiaofeng Wang", "Zheng Zhu", "Wanhua Li", "Ziwei Wang"],
+    "published_at": "2026-12-03", "added_at": "2026-12-06", "status": "arXiv preprint",
+    "paper_url": "https://arxiv.org/abs/2612.06147", "project_url": "https://bofangjia.github.io/LoopEngine/", "code_url": "https://github.com/BofangJia/LoopEngine",
+    "summary_path": "papers/2026-12-06/loopengine-recursive-posttraining.md", "ai_quality_score": 89,
+    "sources": ["https://arxiv.org/abs/2612.06147", "https://arxiv.org/html/2612.06147", "https://bofangjia.github.io/LoopEngine/", "https://github.com/BofangJia/LoopEngine"]
+  },
+  {
+    "id": "arxiv:2612.06153", "doi": "10.48550/arXiv.2612.06153",
+    "title": "Aligning Imagination to Action: Self-Imagination Post-Training for World Action Models",
+    "authors": ["Bofang Jia", "Xinyang Song", "Runxu He", "Wei Xiao", "Fengyin Ke", "Haichao Liu", "Qi Zhang", "Bairan Zhang", "Zhenyu Wu", "Peizhi Tang", "Minghui Lin", "Shizhe Zhang", "Jingsong Liang", "Jingbo Gao", "Yuquan Xue", "Yudong Lin", "Wanhua Li", "Ziwei Wang"],
+    "published_at": "2026-12-03", "added_at": "2026-12-06", "status": "arXiv preprint",
+    "paper_url": "https://arxiv.org/abs/2612.06153", "project_url": "https://bofangjia.github.io/SIP/", "code_url": "https://github.com/BofangJia/SIP",
+    "summary_path": "papers/2026-12-06/sip-self-imagination-posttraining.md", "ai_quality_score": 86,
+    "sources": ["https://arxiv.org/abs/2612.06153", "https://bofangjia.github.io/SIP/", "https://github.com/BofangJia/SIP"]
+  },
+  {
+    "id": "arxiv:2612.06090", "doi": "10.48550/arXiv.2612.06090",
+    "title": "SageVLA-A2: Zero-Shot Instruction Following with Unified Autoregressive Reasoning",
+    "authors": ["Haoxiang Ma", "Jiahao Jiang", "Liqun He", "Xiaoxu Xu", "Yuxiang Zhou", "Ziyan He", "Jiafei Cao", "Jiaqi Peng", "Hangxu Liu", "Guosheng Li", "Zhaxizhuoma", "Hongtao Zhang", "Yili Tang", "Yunsong Zhou", "Yang Tian", "Junhao Cai", "Yangkun Zhu", "Yuan Gao", "Xing Gao", "Dongzhan Zhou", "Ming Zhou", "Chunhua Shen", "Yao Mu", "Weinan Zhang"],
+    "published_at": "2026-12-03", "added_at": "2026-12-06", "status": "arXiv preprint",
+    "paper_url": "https://arxiv.org/abs/2612.06090", "project_url": "https://sage-physicalai.github.io/sagevla-a2/", "code_url": "https://github.com/Sage-PhysicalAI/SageVLA-A-series",
+    "summary_path": "papers/2026-12-06/sagevla-a2-unified-reasoning.md", "ai_quality_score": 86,
+    "sources": ["https://arxiv.org/abs/2612.06090", "https://arxiv.org/html/2612.06090", "https://sage-physicalai.github.io/sagevla-a2/", "https://github.com/Sage-PhysicalAI/SageVLA-A-series"]
   }
 ]

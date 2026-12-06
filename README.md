@@ -6,6 +6,10 @@
 
 | 收录日期 | 论文 | 来源 | 链接 | 一句话简介 |
 | --- | --- | --- | --- | --- |
+| 2026-12-06 | Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates | arXiv 预印本（89/100） | [arXiv:2612.06252](https://arxiv.org/abs/2612.06252) · [简介](papers/2026-12-06/agentic-data-curation.md) | 自动修订示教程序与数据，使多种机器人策略逼近特权教师表现。 |
+| 2026-12-06 | LoopEngine: Recursive Self-Improvement of Generalist Robot Policies from Deployment Rollouts | arXiv 预印本（89/100） | [arXiv:2612.06147](https://arxiv.org/abs/2612.06147) · [简介](papers/2026-12-06/loopengine-recursive-posttraining.md) | 结合成功轨迹模仿与失败轨迹相对反馈，持续改进部署中的 VLA。 |
+| 2026-12-06 | Aligning Imagination to Action: Self-Imagination Post-Training for World Action Models | arXiv 预印本（86/100） | [arXiv:2612.06153](https://arxiv.org/abs/2612.06153) · [简介](papers/2026-12-06/sip-self-imagination-posttraining.md) | 用成功回放中的自生成未来后训练世界模型，增强动作可执行性。 |
+| 2026-12-06 | SageVLA-A2: Zero-Shot Instruction Following with Unified Autoregressive Reasoning | arXiv 预印本（86/100） | [arXiv:2612.06090](https://arxiv.org/abs/2612.06090) · [简介](papers/2026-12-06/sagevla-a2-unified-reasoning.md) | 统一视觉历史、语义推理和动作建模，在已见机器人上完成未见任务。 |
 | 2026-12-03 | AnyH: One Action-Chunking Policy for Any Execution Horizon | arXiv 预印本（87/100） | [arXiv:2612.04360](https://arxiv.org/abs/2612.04360) · [简介](papers/2026-12-03/anyh-any-execution-horizon.md) | 单一动作块策略按运行时延迟切换执行长度，并在 Franka 延迟试验中成功 59/60 次。 |
 | 2026-12-03 | SomaWAM: Learning How the Body Meets the World | arXiv 预印本（87/100） | [arXiv:2612.04358](https://arxiv.org/abs/2612.04358) · [简介](papers/2026-12-03/somawam-body-grounded-world-action.md) | 将扭矩骨架图与身体接触关系码纳入世界动作模型，提升人形机器人移动操作表现。 |
 | 2026-12-03 | Look Back, Look Ahead, Act Now: Bridging World Prediction and Robot Action | arXiv 预印本（81/100） | [arXiv:2612.04141](https://arxiv.org/abs/2612.04141) · [简介](papers/2026-12-03/gatewam-reliable-future-guidance.md) | 以多个紧凑未来目标及可靠性门控选择动作，在 Franka 三类操作中改善成功率。 |
