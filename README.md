@@ -6,6 +6,9 @@
 
 | 收录日期 | 论文 | 来源 | 链接 | 一句话简介 |
 | --- | --- | --- | --- | --- |
+| 2026-12-09 | SpaVLA: From Explicit 3D Spatial Understanding to Robotic Manipulation | arXiv 预印本（88/100） | [arXiv:2612.11628](https://arxiv.org/abs/2612.11628) · [简介](papers/2026-12-09/spavla-explicit-3d-spatial-understanding.md) | 用显式三维空间问答引导动作生成，在空间约束操作与真机布局变化下显著领先基线。 |
+| 2026-12-09 | UniWAVE: Unifying World as Video for Embodied Intelligence | arXiv 预印本（86/100） | [arXiv:2612.11656](https://arxiv.org/abs/2612.11656) · [简介](papers/2026-12-09/uniwave-world-as-video.md) | 将相机解耦的机器人动作编码为视频，实现统一世界建模与闭环操作。 |
+| 2026-12-09 | Humanoid World: A Comprehensive Benchmark for Humanoid Loco-Manipulation from Simulation to the Real World | arXiv 预印本（83/100） | [arXiv:2612.11498](https://arxiv.org/abs/2612.11498) · [简介](papers/2026-12-09/humanoid-world-loco-manipulation-benchmark.md) | 构建百任务真实场景仿真基准，揭示人形 VLA 跨场景与长程操作的明显短板。 |
 | 2026-12-06 | Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates | arXiv 预印本（89/100） | [arXiv:2612.06252](https://arxiv.org/abs/2612.06252) · [简介](papers/2026-12-06/agentic-data-curation.md) | 自动修订示教程序与数据，使多种机器人策略逼近特权教师表现。 |
 | 2026-12-06 | LoopEngine: Recursive Self-Improvement of Generalist Robot Policies from Deployment Rollouts | arXiv 预印本（89/100） | [arXiv:2612.06147](https://arxiv.org/abs/2612.06147) · [简介](papers/2026-12-06/loopengine-recursive-posttraining.md) | 结合成功轨迹模仿与失败轨迹相对反馈，持续改进部署中的 VLA。 |
 | 2026-12-06 | Aligning Imagination to Action: Self-Imagination Post-Training for World Action Models | arXiv 预印本（86/100） | [arXiv:2612.06153](https://arxiv.org/abs/2612.06153) · [简介](papers/2026-12-06/sip-self-imagination-posttraining.md) | 用成功回放中的自生成未来后训练世界模型，增强动作可执行性。 |

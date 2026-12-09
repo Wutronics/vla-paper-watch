@@ -758,5 +758,32 @@
     "paper_url": "https://arxiv.org/abs/2612.06090", "project_url": "https://sage-physicalai.github.io/sagevla-a2/", "code_url": "https://github.com/Sage-PhysicalAI/SageVLA-A-series",
     "summary_path": "papers/2026-12-06/sagevla-a2-unified-reasoning.md", "ai_quality_score": 86,
     "sources": ["https://arxiv.org/abs/2612.06090", "https://arxiv.org/html/2612.06090", "https://sage-physicalai.github.io/sagevla-a2/", "https://github.com/Sage-PhysicalAI/SageVLA-A-series"]
+  },
+  {
+    "id": "arxiv:2612.11628", "doi": "10.48550/arXiv.2612.11628",
+    "title": "SpaVLA: From Explicit 3D Spatial Understanding to Robotic Manipulation",
+    "authors": ["Bin Wang", "Xinyi Chen", "Mengchen Ma", "Pingrui Zhang", "Weipeng Zhong", "Xiaoxu Xu", "Jingli Lin", "Shuai Yang", "Jiafei Cao", "Jingbo Wang", "Kailin Li", "Weinan Zhang"],
+    "published_at": "2026-12-07", "added_at": "2026-12-09", "status": "arXiv preprint",
+    "paper_url": "https://arxiv.org/abs/2612.11628", "project_url": "https://blinleaf.github.io/spavla/", "code_url": "https://github.com/blinleaf/SpaVLA",
+    "summary_path": "papers/2026-12-09/spavla-explicit-3d-spatial-understanding.md", "ai_quality_score": 88,
+    "sources": ["https://arxiv.org/abs/2612.11628", "https://arxiv.org/html/2612.11628", "https://blinleaf.github.io/spavla/", "https://github.com/blinleaf/SpaVLA"]
+  },
+  {
+    "id": "arxiv:2612.11656", "doi": "10.48550/arXiv.2612.11656",
+    "title": "UniWAVE: Unifying World as Video for Embodied Intelligence",
+    "authors": ["Yikun Miao", "Hongrui Yin", "Zhiming Liu", "Teng Xi", "Xiaoyi Pang", "Quanxin Shou", "Ziyu Wang", "Bohai Gu", "Haodong Wang", "Guoxin Zhang", "Pengfei Wan", "Song Guo"],
+    "published_at": "2026-12-07", "added_at": "2026-12-09", "status": "arXiv preprint",
+    "paper_url": "https://arxiv.org/abs/2612.11656", "project_url": "https://joshmiao.github.io/UniWAVE/", "code_url": null,
+    "summary_path": "papers/2026-12-09/uniwave-world-as-video.md", "ai_quality_score": 86,
+    "sources": ["https://arxiv.org/abs/2612.11656", "https://arxiv.org/html/2612.11656", "https://joshmiao.github.io/UniWAVE/"]
+  },
+  {
+    "id": "arxiv:2612.11498", "doi": "10.48550/arXiv.2612.11498",
+    "title": "Humanoid World: A Comprehensive Benchmark for Humanoid Loco-Manipulation from Simulation to the Real World",
+    "authors": ["Kuangji Zuo", "Jiaqi Bai", "Zhuoyuan Yu", "Wenqi Liang", "Chuhao Zhou", "Bofan Lyu", "Hengyu Dai", "Junpeng Zhang", "Tong Li", "Yiyan He", "Zhiqin Zhang", "Fengrui Huang", "Wenrui Hu", "Daoyuan Zhu", "Yuhang Zhang", "Yuman Gao", "Jindou Jia", "Jiahua Dong", "Jianfei Yang"],
+    "published_at": "2026-12-07", "added_at": "2026-12-09", "status": "arXiv preprint",
+    "paper_url": "https://arxiv.org/abs/2612.11498", "project_url": "https://humanoidworld.github.io/", "code_url": null,
+    "summary_path": "papers/2026-12-09/humanoid-world-loco-manipulation-benchmark.md", "ai_quality_score": 83,
+    "sources": ["https://arxiv.org/abs/2612.11498", "https://arxiv.org/html/2612.11498", "https://humanoidworld.github.io/"]
   }
 ]
