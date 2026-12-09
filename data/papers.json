@@ -785,5 +785,14 @@
     "paper_url": "https://arxiv.org/abs/2612.11498", "project_url": "https://humanoidworld.github.io/", "code_url": null,
     "summary_path": "papers/2026-12-09/humanoid-world-loco-manipulation-benchmark.md", "ai_quality_score": 83,
     "sources": ["https://arxiv.org/abs/2612.11498", "https://arxiv.org/html/2612.11498", "https://humanoidworld.github.io/"]
+  },
+  {
+    "id": "arxiv:2612.11385", "doi": "10.48550/arXiv.2612.11385",
+    "title": "From Hesitation to Decision: Guiding Robotic Actions through Introspective Attention Dynamics",
+    "authors": ["Yanzhuo Fu", "Yilin Gao", "Xinyi Liu", "Shiyi Mu", "Shugong Xu"],
+    "published_at": "2026-12-07", "added_at": "2026-12-09", "status": "arXiv preprint; AAAI 2027 acceptance claimed by authors, unverified officially",
+    "paper_url": "https://arxiv.org/abs/2612.11385", "project_url": null, "code_url": "https://github.com/Victor287-gif/IAG",
+    "summary_path": "papers/2026-12-09/iag-introspective-attention-guidance.md", "ai_quality_score": 86,
+    "sources": ["https://arxiv.org/abs/2612.11385", "https://arxiv.org/html/2612.11385", "https://github.com/Victor287-gif/IAG"]
   }
 ]

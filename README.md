@@ -6,6 +6,7 @@
 
 | 收录日期 | 论文 | 来源 | 链接 | 一句话简介 |
 | --- | --- | --- | --- | --- |
+| 2026-12-09 | From Hesitation to Decision: Guiding Robotic Actions through Introspective Attention Dynamics | arXiv 预印本（86/100） | [arXiv:2612.11385](https://arxiv.org/abs/2612.11385) · [简介](papers/2026-12-09/iag-introspective-attention-guidance.md) | 利用推理时注意力动态修正 VLA 动作，在真机单任务中将成功率从 60% 提至 85%。 |
 | 2026-12-09 | SpaVLA: From Explicit 3D Spatial Understanding to Robotic Manipulation | arXiv 预印本（88/100） | [arXiv:2612.11628](https://arxiv.org/abs/2612.11628) · [简介](papers/2026-12-09/spavla-explicit-3d-spatial-understanding.md) | 用显式三维空间问答引导动作生成，在空间约束操作与真机布局变化下显著领先基线。 |
 | 2026-12-09 | UniWAVE: Unifying World as Video for Embodied Intelligence | arXiv 预印本（86/100） | [arXiv:2612.11656](https://arxiv.org/abs/2612.11656) · [简介](papers/2026-12-09/uniwave-world-as-video.md) | 将相机解耦的机器人动作编码为视频，实现统一世界建模与闭环操作。 |
 | 2026-12-09 | Humanoid World: A Comprehensive Benchmark for Humanoid Loco-Manipulation from Simulation to the Real World | arXiv 预印本（83/100） | [arXiv:2612.11498](https://arxiv.org/abs/2612.11498) · [简介](papers/2026-12-09/humanoid-world-loco-manipulation-benchmark.md) | 构建百任务真实场景仿真基准，揭示人形 VLA 跨场景与长程操作的明显短板。 |
