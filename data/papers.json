@@ -794,5 +794,50 @@
     "paper_url": "https://arxiv.org/abs/2612.11385", "project_url": null, "code_url": "https://github.com/Victor287-gif/IAG",
     "summary_path": "papers/2026-12-09/iag-introspective-attention-guidance.md", "ai_quality_score": 86,
     "sources": ["https://arxiv.org/abs/2612.11385", "https://arxiv.org/html/2612.11385", "https://github.com/Victor287-gif/IAG"]
+  },
+  {
+    "id": "arxiv:2612.18403", "doi": "10.48550/arXiv.2612.18403",
+    "title": "WorldMemory: Unifying Recall and Prediction in World Action Models",
+    "authors": ["Jiahao Liu", "Yupeng Zheng", "Chaoyue Li", "Yuhang Zheng", "Zhongpu Xia", "Haoran Li", "Dongbin Zhao"],
+    "published_at": "2026-12-11", "added_at": "2026-12-15", "status": "arXiv preprint",
+    "paper_url": "https://arxiv.org/abs/2612.18403", "project_url": "https://liujiahao2077.github.io/WorldMemory.github.io/", "code_url": "https://github.com/liujiahao2077/WorldMemory",
+    "summary_path": "papers/2026-12-15/worldmemory-recall-prediction.md", "ai_quality_score": 90,
+    "sources": ["https://arxiv.org/abs/2612.18403", "https://arxiv.org/html/2612.18403", "https://liujiahao2077.github.io/WorldMemory.github.io/", "https://github.com/liujiahao2077/WorldMemory"]
+  },
+  {
+    "id": "arxiv:2612.19032", "doi": "10.48550/arXiv.2612.19032",
+    "title": "Visual Thought Action Model: Grounding Video Foundation Models for Generalizable Robot Manipulation",
+    "authors": ["Juncheng Mu", "Chengyu Bai", "Longfei Li", "Chenxiao Zhang", "Youliang Zhang", "Shaoting Qiao", "Heyuan Yao", "Hao Luo", "Zhilong Zhang", "Guanghao Li", "Shanghang Zhang", "Boyi Li", "Huazhe Xu", "Qian Wang"],
+    "published_at": "2026-12-11", "added_at": "2026-12-15", "status": "arXiv preprint",
+    "paper_url": "https://arxiv.org/abs/2612.19032", "project_url": "https://visual-thought-action-model.github.io/", "code_url": null,
+    "summary_path": "papers/2026-12-15/vta-visual-thought-action.md", "ai_quality_score": 88,
+    "sources": ["https://arxiv.org/abs/2612.19032", "https://arxiv.org/html/2612.19032", "https://visual-thought-action-model.github.io/"]
+  },
+  {
+    "id": "arxiv:2612.18079", "doi": "10.48550/arXiv.2612.18079",
+    "title": "A Generalist via Latent Actions for Real-World Robot Manipulation",
+    "authors": ["Jung Min Lee", "Kyuhwan Shim", "Dowon Kim", "Jisung Kim", "Sihaeng Lee", "Seung Hwan Kim", "Jinhyung Kim", "Jungwoo Lee"],
+    "published_at": "2026-12-11", "added_at": "2026-12-15", "status": "arXiv preprint",
+    "paper_url": "https://arxiv.org/abs/2612.18079", "project_url": null, "code_url": null,
+    "summary_path": "papers/2026-12-15/gla-latent-actions-generalist.md", "ai_quality_score": 87,
+    "sources": ["https://arxiv.org/abs/2612.18079", "https://arxiv.org/html/2612.18079"]
+  },
+  {
+    "id": "arxiv:2612.18396", "doi": "10.48550/arXiv.2612.18396",
+    "title": "Σ-0: Learning Humanoid Dexterous Whole-Body Manipulation from Any Demonstration",
+    "authors": ["Sheng Yin", "Rui Li", "Jiabao Tang", "Yingzhu Wang", "Hanfang Liang", "Qingyao Xu", "Zibo Zhou", "Jiayue Du", "Weixin Li", "Yue Hu", "Yunhong Wang", "Siheng Chen"],
+    "published_at": "2026-12-11", "added_at": "2026-12-15", "status": "arXiv preprint",
+    "paper_url": "https://arxiv.org/abs/2612.18396", "project_url": "https://shengyin1224.github.io/sigma0-humanoid/", "code_url": null,
+    "summary_path": "papers/2026-12-15/sigma0-humanoid-demonstrations.md", "ai_quality_score": 86,
+    "sources": ["https://arxiv.org/abs/2612.18396", "https://arxiv.org/html/2612.18396", "https://shengyin1224.github.io/sigma0-humanoid/"]
+  },
+  {
+    "id": "arxiv:2612.19034", "doi": "10.48550/arXiv.2612.19034",
+    "title": "PLAMI: Efficient Robot Agents for Long-Horizon Manipulation",
+    "authors": ["Sara Pieri", "Paul Pacaud", "Josef Sivic", "Shizhe Chen", "Cordelia Schmid"],
+    "published_at": "2026-12-11", "added_at": "2026-12-15", "status": "arXiv preprint",
+    "paper_url": "https://arxiv.org/abs/2612.19034", "project_url": "https://www.di.ens.fr/willow/research/plami/", "code_url": "https://github.com/sarapieri/plami",
+    "summary_path": "papers/2026-12-15/plami-long-horizon-agents.md", "ai_quality_score": 85,
+    "sources": ["https://arxiv.org/abs/2612.19034", "https://arxiv.org/html/2612.19034", "https://www.di.ens.fr/willow/research/plami/", "https://github.com/sarapieri/plami"]
   }
 ]

@@ -6,6 +6,11 @@
 
 | 收录日期 | 论文 | 来源 | 链接 | 一句话简介 |
 | --- | --- | --- | --- | --- |
+| 2026-12-15 | WorldMemory: Unifying Recall and Prediction in World Action Models | arXiv 预印本（90/100） | [arXiv:2612.18403](https://arxiv.org/abs/2612.18403) · [简介](papers/2026-12-15/worldmemory-recall-prediction.md) | 将历史回忆与未来预测统一训练，在长程记忆基准和四项真机任务中领先对照。 |
+| 2026-12-15 | Visual Thought Action Model: Grounding Video Foundation Models for Generalizable Robot Manipulation | arXiv 预印本（88/100） | [arXiv:2612.19032](https://arxiv.org/abs/2612.19032) · [简介](papers/2026-12-15/vta-visual-thought-action.md) | 将视频模型的视觉计划转为动作记忆，驱动闭环 VLA 完成跨场景操作。 |
+| 2026-12-15 | A Generalist via Latent Actions for Real-World Robot Manipulation | arXiv 预印本（87/100） | [arXiv:2612.18079](https://arxiv.org/abs/2612.18079) · [简介](papers/2026-12-15/gla-latent-actions-generalist.md) | 从大量异构无动作标注视频学习潜在动作，提升通用机器人操作泛化。 |
+| 2026-12-15 | Σ-0: Learning Humanoid Dexterous Whole-Body Manipulation from Any Demonstration | arXiv 预印本（86/100） | [arXiv:2612.18396](https://arxiv.org/abs/2612.18396) · [简介](papers/2026-12-15/sigma0-humanoid-demonstrations.md) | 用统一的身体与指尖达成几何表示合并异构示教，在 G1 真机验证。 |
+| 2026-12-15 | PLAMI: Efficient Robot Agents for Long-Horizon Manipulation | arXiv 预印本（85/100） | [arXiv:2612.19034](https://arxiv.org/abs/2612.19034) · [简介](papers/2026-12-15/plami-long-horizon-agents.md) | 以规划、监控和选择性干预协调冻结 VLA，改善长程任务恢复。 |
 | 2026-12-09 | From Hesitation to Decision: Guiding Robotic Actions through Introspective Attention Dynamics | arXiv 预印本（86/100） | [arXiv:2612.11385](https://arxiv.org/abs/2612.11385) · [简介](papers/2026-12-09/iag-introspective-attention-guidance.md) | 利用推理时注意力动态修正 VLA 动作，在真机单任务中将成功率从 60% 提至 85%。 |
 | 2026-12-09 | SpaVLA: From Explicit 3D Spatial Understanding to Robotic Manipulation | arXiv 预印本（88/100） | [arXiv:2612.11628](https://arxiv.org/abs/2612.11628) · [简介](papers/2026-12-09/spavla-explicit-3d-spatial-understanding.md) | 用显式三维空间问答引导动作生成，在空间约束操作与真机布局变化下显著领先基线。 |
 | 2026-12-09 | UniWAVE: Unifying World as Video for Embodied Intelligence | arXiv 预印本（86/100） | [arXiv:2612.11656](https://arxiv.org/abs/2612.11656) · [简介](papers/2026-12-09/uniwave-world-as-video.md) | 将相机解耦的机器人动作编码为视频，实现统一世界建模与闭环操作。 |
