@@ -6,6 +6,11 @@
 
 | 收录日期 | 论文 | 来源 | 链接 | 一句话简介 |
 | --- | --- | --- | --- | --- |
+| 2026-12-19 | WAMology: What Matters in World Action Modeling | arXiv 预印本（92/100） | [arXiv:2612.29375](https://arxiv.org/abs/2612.29375) · [简介](papers/2026-12-19/wamology-world-action-modeling.md) | 受控比较 200 余个世界动作策略，明确视频损失、未来条件与历史观测的作用。 |
+| 2026-12-19 | SwiftWAM: Rolling Multi-Horizon Latent World-Action Models from Scratch for Real-Time Manipulation | arXiv 预印本（89/100） | [arXiv:2612.29342](https://arxiv.org/abs/2612.29342) · [简介](papers/2026-12-19/swiftwam-real-time-manipulation.md) | 从紧凑视觉特征训练滚动世界动作模型，在单张 4090 上实现真机 15–30 Hz 控制。 |
+| 2026-12-19 | Camera is All You Need: Teaching VLA Contact-rich Manipulation without Force Sensors | arXiv 预印本（88/100） | [arXiv:2612.24864](https://arxiv.org/abs/2612.24864) · [简介](papers/2026-12-19/extra-contact-without-force-sensors.md) | 从示教命令与到达位置差值学习接触残差，提升无额外力传感器 VLA 操作。 |
+| 2026-12-19 | What Your Policy Cannot See: Robot Data Curation via Observability Estimation | arXiv 预印本（86/100） | [arXiv:2612.29411](https://arxiv.org/abs/2612.29411) · [简介](papers/2026-12-19/focus-observability-curation.md) | 以可观察性筛选示教，仅保留 60% 数据即可提升 VLA 闭环成功率。 |
+| 2026-12-19 | DexLoop: A Scalable, Generalizable, Asynchronous Learning System for Real-World Robot Post-Training | arXiv 预印本（84/100） | [arXiv:2612.29272](https://arxiv.org/abs/2612.29272) · [简介](papers/2026-12-19/dexloop-asynchronous-posttraining.md) | 异步连接真机执行、人工接管和云端学习，缩短 VLA 后训练周转时间。 |
 | 2026-12-15 | WorldMemory: Unifying Recall and Prediction in World Action Models | arXiv 预印本（90/100） | [arXiv:2612.18403](https://arxiv.org/abs/2612.18403) · [简介](papers/2026-12-15/worldmemory-recall-prediction.md) | 将历史回忆与未来预测统一训练，在长程记忆基准和四项真机任务中领先对照。 |
 | 2026-12-15 | Visual Thought Action Model: Grounding Video Foundation Models for Generalizable Robot Manipulation | arXiv 预印本（88/100） | [arXiv:2612.19032](https://arxiv.org/abs/2612.19032) · [简介](papers/2026-12-15/vta-visual-thought-action.md) | 将视频模型的视觉计划转为动作记忆，驱动闭环 VLA 完成跨场景操作。 |
 | 2026-12-15 | A Generalist via Latent Actions for Real-World Robot Manipulation | arXiv 预印本（87/100） | [arXiv:2612.18079](https://arxiv.org/abs/2612.18079) · [简介](papers/2026-12-15/gla-latent-actions-generalist.md) | 从大量异构无动作标注视频学习潜在动作，提升通用机器人操作泛化。 |

@@ -839,5 +839,50 @@
     "paper_url": "https://arxiv.org/abs/2612.19034", "project_url": "https://www.di.ens.fr/willow/research/plami/", "code_url": "https://github.com/sarapieri/plami",
     "summary_path": "papers/2026-12-15/plami-long-horizon-agents.md", "ai_quality_score": 85,
     "sources": ["https://arxiv.org/abs/2612.19034", "https://arxiv.org/html/2612.19034", "https://www.di.ens.fr/willow/research/plami/", "https://github.com/sarapieri/plami"]
+  },
+  {
+    "id": "arxiv:2612.29375", "doi": "10.48550/arXiv.2612.29375",
+    "title": "WAMology: What Matters in World Action Modeling",
+    "authors": ["Elie Aljalbout", "Moritz Reuss", "Alperen Degirmenci", "Jenai Xuning Yang", "Yashraj Narang", "Fabio Ramos"],
+    "published_at": "2026-12-17", "added_at": "2026-12-19", "status": "arXiv preprint",
+    "paper_url": "https://arxiv.org/abs/2612.29375", "project_url": null, "code_url": null,
+    "summary_path": "papers/2026-12-19/wamology-world-action-modeling.md", "ai_quality_score": 92,
+    "sources": ["https://arxiv.org/abs/2612.29375", "https://arxiv.org/html/2612.29375"]
+  },
+  {
+    "id": "arxiv:2612.29342", "doi": "10.48550/arXiv.2612.29342",
+    "title": "SwiftWAM: Rolling Multi-Horizon Latent World-Action Models from Scratch for Real-Time Manipulation",
+    "authors": ["Hao Chen", "Guodong Lv", "Kewei Zhang", "Wenbo Huang", "Yintianrun Zhang", "Daquan Zhou"],
+    "published_at": "2026-12-17", "added_at": "2026-12-19", "status": "arXiv preprint",
+    "paper_url": "https://arxiv.org/abs/2612.29342", "project_url": "https://dagroup-pku.github.io/SwiftWAM/", "code_url": "https://github.com/DAGroup-PKU/SwiftWAM",
+    "summary_path": "papers/2026-12-19/swiftwam-real-time-manipulation.md", "ai_quality_score": 89,
+    "sources": ["https://arxiv.org/abs/2612.29342", "https://arxiv.org/html/2612.29342", "https://dagroup-pku.github.io/SwiftWAM/", "https://github.com/DAGroup-PKU/SwiftWAM"]
+  },
+  {
+    "id": "arxiv:2612.24864", "doi": "10.48550/arXiv.2612.24864",
+    "title": "Camera is All You Need: Teaching VLA Contact-rich Manipulation without Force Sensors",
+    "authors": ["Wenrui Xie", "Ziyu Wan", "Jialong Li", "Davide Tateo", "Maj Stenmark", "Lin Zhao", "Volker Krueger"],
+    "published_at": "2026-12-15", "added_at": "2026-12-19", "status": "arXiv preprint",
+    "paper_url": "https://arxiv.org/abs/2612.24864", "project_url": null, "code_url": null,
+    "summary_path": "papers/2026-12-19/extra-contact-without-force-sensors.md", "ai_quality_score": 88,
+    "sources": ["https://arxiv.org/abs/2612.24864", "https://arxiv.org/html/2612.24864"]
+  },
+  {
+    "id": "arxiv:2612.29411", "doi": "10.48550/arXiv.2612.29411",
+    "title": "What Your Policy Cannot See: Robot Data Curation via Observability Estimation",
+    "authors": ["Tian Gao", "Zhengxu Yan", "Anubha Mahajan", "Rohan Tan Bhowmik", "Joey Hejna", "Dorsa Sadigh", "Chelsea Finn"],
+    "published_at": "2026-12-17", "added_at": "2026-12-19", "status": "arXiv preprint",
+    "paper_url": "https://arxiv.org/abs/2612.29411", "project_url": "https://focus-observability.github.io/", "code_url": null,
+    "summary_path": "papers/2026-12-19/focus-observability-curation.md", "ai_quality_score": 86,
+    "sources": ["https://arxiv.org/abs/2612.29411", "https://arxiv.org/html/2612.29411", "https://focus-observability.github.io/"]
+  },
+  {
+    "id": "arxiv:2612.29272", "doi": "10.48550/arXiv.2612.29272",
+    "title": "DexLoop: A Scalable, Generalizable, Asynchronous Learning System for Real-World Robot Post-Training",
+    "authors": ["Long Yang", "Xiaohang Shi", "Xianchi Deng", "Chao Wang", "Siyu Zhang", "Biao Wang", "Zhiyu Duan", "Ze Yu", "Botao Liu", "Kangjun Guo", "Jie Zhao", "Kai Liu", "Bin Xie", "Tiancai Wang"],
+    "published_at": "2026-12-17", "added_at": "2026-12-19", "status": "arXiv preprint",
+    "paper_url": "https://arxiv.org/abs/2612.29272", "project_url": "https://dexmal.github.io/dexloop/", "code_url": null,
+    "summary_path": "papers/2026-12-19/dexloop-asynchronous-posttraining.md", "ai_quality_score": 84,
+    "sources": ["https://arxiv.org/abs/2612.29272", "https://arxiv.org/html/2612.29272", "https://dexmal.github.io/dexloop/"]
   }
 ]
