@@ -884,5 +884,50 @@
     "paper_url": "https://arxiv.org/abs/2612.29272", "project_url": "https://dexmal.github.io/dexloop/", "code_url": null,
     "summary_path": "papers/2026-12-19/dexloop-asynchronous-posttraining.md", "ai_quality_score": 84,
     "sources": ["https://arxiv.org/abs/2612.29272", "https://arxiv.org/html/2612.29272", "https://dexmal.github.io/dexloop/"]
+  },
+  {
+    "id": "arxiv:2612.29867", "doi": "10.48550/arXiv.2612.29867",
+    "title": "Drift-WAM: Tailoring Video and Action Objectives for One-Step World-Action Models",
+    "authors": ["Juil Koo", "Jia-Wei Liu", "Fu-Jen Chu", "Shengyi Qian", "Minhyuk Sung", "Zhaoen Su"],
+    "published_at": "2026-12-18", "added_at": "2026-12-22", "status": "arXiv preprint",
+    "paper_url": "https://arxiv.org/abs/2612.29867", "project_url": "https://63days.github.io/drift-wam/", "code_url": null,
+    "summary_path": "papers/2026-12-22/drift-wam-one-step-world-action.md", "ai_quality_score": 89,
+    "sources": ["https://arxiv.org/abs/2612.29867", "https://arxiv.org/html/2612.29867", "https://63days.github.io/drift-wam/"]
+  },
+  {
+    "id": "arxiv:2612.30279", "doi": "10.48550/arXiv.2612.30279",
+    "title": "Vision-Language Reward Models Confuse Near-Misses with Successes in Robot Manipulation",
+    "authors": ["Kevin Yang", "Kanpat Vesessook", "Aaron Zhang"],
+    "published_at": "2026-12-18", "added_at": "2026-12-22", "status": "arXiv preprint; ICLR 2027 acceptance unverified",
+    "paper_url": "https://arxiv.org/abs/2612.30279", "project_url": "https://nearmiss-eval.github.io/", "code_url": "https://github.com/Keviny2007/nearmiss",
+    "summary_path": "papers/2026-12-22/near-miss-vision-language-reward-models.md", "ai_quality_score": 85,
+    "sources": ["https://arxiv.org/abs/2612.30279", "https://arxiv.org/html/2612.30279", "https://nearmiss-eval.github.io/", "https://github.com/Keviny2007/nearmiss"]
+  },
+  {
+    "id": "arxiv:2612.30045", "doi": "10.48550/arXiv.2612.30045",
+    "title": "TacFRS: Plug-in Flow Reversal for High-Frequency Tactile Revision of VLA Models",
+    "authors": ["Chaoyi Liu", "Kaiyue Chen", "Junlai Li", "Rongxuan Zhang", "Tianjian Xu", "Qin Huang", "Hao Su", "Rui Chen", "Jing Xu"],
+    "published_at": "2026-12-18", "added_at": "2026-12-22", "status": "arXiv preprint",
+    "paper_url": "https://arxiv.org/abs/2612.30045", "project_url": null, "code_url": null,
+    "summary_path": "papers/2026-12-22/tacfrs-tactile-revision-vla.md", "ai_quality_score": 84,
+    "sources": ["https://arxiv.org/abs/2612.30045", "https://arxiv.org/html/2612.30045"]
+  },
+  {
+    "id": "arxiv:2612.30082", "doi": "10.48550/arXiv.2612.30082",
+    "title": "RoLT: Robot Learning with Text",
+    "authors": ["Zhipeng Cai", "Shugao Ma", "Xitong Yang", "Beibei Liu", "Sizhe An", "Robert Wang", "Jakob Julian Engel"],
+    "published_at": "2026-12-18", "added_at": "2026-12-22", "status": "arXiv preprint",
+    "paper_url": "https://arxiv.org/abs/2612.30082", "project_url": null, "code_url": "https://github.com/facebookresearch/RoLT",
+    "summary_path": "papers/2026-12-22/rolt-robot-learning-with-text.md", "ai_quality_score": 84,
+    "sources": ["https://arxiv.org/abs/2612.30082", "https://arxiv.org/html/2612.30082", "https://github.com/facebookresearch/RoLT"]
+  },
+  {
+    "id": "arxiv:2612.30380", "doi": "10.48550/arXiv.2612.30380",
+    "title": "Executable but Not Composable: Diagnosing Compositional Generalization Failures in Vision-Language-Action Models",
+    "authors": ["Zhaoyang Shi", "Xin Zhou", "Xinzhu Dong", "Miao Jin", "Wuxuan Gong", "Chen Wei", "Xiaobo Liu", "Jitong Huo", "Pengbo Wang", "Weiran Xu"],
+    "published_at": "2026-12-18", "added_at": "2026-12-22", "status": "arXiv preprint",
+    "paper_url": "https://arxiv.org/abs/2612.30380", "project_url": null, "code_url": null,
+    "summary_path": "papers/2026-12-22/vla-compositional-generalization-failures.md", "ai_quality_score": 81,
+    "sources": ["https://arxiv.org/abs/2612.30380", "https://arxiv.org/html/2612.30380"]
   }
 ]

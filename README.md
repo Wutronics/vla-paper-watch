@@ -6,6 +6,11 @@
 
 | 收录日期 | 论文 | 来源 | 链接 | 一句话简介 |
 | --- | --- | --- | --- | --- |
+| 2026-12-22 | Drift-WAM: Tailoring Video and Action Objectives for One-Step World-Action Models | arXiv 预印本（89/100） | [arXiv:2612.29867](https://arxiv.org/abs/2612.29867) · [简介](papers/2026-12-22/drift-wam-one-step-world-action.md) | 对齐单步视频特征并用 drifting 损失生成动作，在真机和 RoboTwin 兼顾成功率与低时延。 |
+| 2026-12-22 | Vision-Language Reward Models Confuse Near-Misses with Successes in Robot Manipulation | arXiv 预印本（录用待核实；85/100） | [arXiv:2612.30279](https://arxiv.org/abs/2612.30279) · [简介](papers/2026-12-22/near-miss-vision-language-reward-models.md) | 以任务成功边界构造临界失败，揭示视觉语言奖励模型对轻微失误的系统性漏判。 |
+| 2026-12-22 | TacFRS: Plug-in Flow Reversal for High-Frequency Tactile Revision of VLA Models | arXiv 预印本（84/100） | [arXiv:2612.30045](https://arxiv.org/abs/2612.30045) · [简介](papers/2026-12-22/tacfrs-tactile-revision-vla.md) | 冻结 VLA 并接入高频触觉动作修正，在四项真机接触任务上改善成功率。 |
+| 2026-12-22 | RoLT: Robot Learning with Text | arXiv 预印本（84/100） | [arXiv:2612.30082](https://arxiv.org/abs/2612.30082) · [简介](papers/2026-12-22/rolt-robot-learning-with-text.md) | 将稀疏关键动作编码为普通文本，让标准 VLM 在三个仿真操作基准上达到强控制表现。 |
+| 2026-12-22 | Executable but Not Composable: Diagnosing Compositional Generalization Failures in Vision-Language-Action Models | arXiv 预印本（81/100） | [arXiv:2612.30380](https://arxiv.org/abs/2612.30380) · [简介](papers/2026-12-22/vla-compositional-generalization-failures.md) | 分层定位 VLA 未见技能组合失败，验证阶段边界监督和层级执行的改善作用。 |
 | 2026-12-19 | WAMology: What Matters in World Action Modeling | arXiv 预印本（92/100） | [arXiv:2612.29375](https://arxiv.org/abs/2612.29375) · [简介](papers/2026-12-19/wamology-world-action-modeling.md) | 受控比较 200 余个世界动作策略，明确视频损失、未来条件与历史观测的作用。 |
 | 2026-12-19 | SwiftWAM: Rolling Multi-Horizon Latent World-Action Models from Scratch for Real-Time Manipulation | arXiv 预印本（89/100） | [arXiv:2612.29342](https://arxiv.org/abs/2612.29342) · [简介](papers/2026-12-19/swiftwam-real-time-manipulation.md) | 从紧凑视觉特征训练滚动世界动作模型，在单张 4090 上实现真机 15–30 Hz 控制。 |
 | 2026-12-19 | Camera is All You Need: Teaching VLA Contact-rich Manipulation without Force Sensors | arXiv 预印本（88/100） | [arXiv:2612.24864](https://arxiv.org/abs/2612.24864) · [简介](papers/2026-12-19/extra-contact-without-force-sensors.md) | 从示教命令与到达位置差值学习接触残差，提升无额外力传感器 VLA 操作。 |
