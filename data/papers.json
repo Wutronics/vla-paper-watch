@@ -929,5 +929,50 @@
     "paper_url": "https://arxiv.org/abs/2612.30380", "project_url": null, "code_url": null,
     "summary_path": "papers/2026-12-22/vla-compositional-generalization-failures.md", "ai_quality_score": 81,
     "sources": ["https://arxiv.org/abs/2612.30380", "https://arxiv.org/html/2612.30380"]
+  },
+  {
+    "id": "arxiv:2612.35449", "doi": "10.48550/arXiv.2612.35449",
+    "title": "DexWLA: Scaling Embodied Foundation Models for Agentic Dexterous Manipulation",
+    "authors": ["Shuai Chen", "Yiming Chen", "Yiyang Chen", "Zhongxi Chen", "Zhijie Deng", "Xiaoyang Du", "Haotian He", "Xiao Huang", "Jiachun Jin", "Jiacheng Li", "Yaping Li", "Zhanhui Lin", "Xiangcheng Liu", "Zhihong Liu", "Haonan Wang", "Yiqing Wang", "Xiaoqian Wu", "Ziheng Xi", "Xiao Xia", "Wei Xiao", "Congsheng Xu", "Yi Yang", "Mingzhe Ye", "Wenchao Yue", "Qi Zhang", "Zhisheng Zheng", "Jianbo Zhou", "Zetong Zhou"],
+    "published_at": "2026-12-21", "added_at": "2026-12-25", "status": "arXiv preprint",
+    "paper_url": "https://arxiv.org/abs/2612.35449", "project_url": "https://dexwla.github.io/", "code_url": null,
+    "summary_path": "papers/2026-12-25/dexwla-agentic-dexterous-manipulation.md", "ai_quality_score": 91,
+    "sources": ["https://arxiv.org/abs/2612.35449", "https://arxiv.org/html/2612.35449", "https://dexwla.github.io/"]
+  },
+  {
+    "id": "arxiv:2612.38641", "doi": "10.48550/arXiv.2612.38641",
+    "title": "Not Your Average Joe: Role-Guided Robot Acclimation at Deployment",
+    "authors": ["Jadelynn Dao", "Milan Ganai", "Yasmina Abukhadra", "Mozhgan Nasr Azadani", "Clark Barrett", "Jiajun Wu", "Marco Pavone"],
+    "published_at": "2026-12-23", "added_at": "2026-12-25", "status": "arXiv preprint",
+    "paper_url": "https://arxiv.org/abs/2612.38641", "project_url": null, "code_url": null,
+    "summary_path": "papers/2026-12-25/role-guided-robot-acclimation.md", "ai_quality_score": 88,
+    "sources": ["https://arxiv.org/abs/2612.38641", "https://arxiv.org/html/2612.38641"]
+  },
+  {
+    "id": "arxiv:2612.39252", "doi": "10.48550/arXiv.2612.39252",
+    "title": "Ego2Dex: Learning Dexterous Manipulation through Shared Human-Robot Hand Latents",
+    "authors": ["Qingyu Fan", "Yong Wang", "Lei Zhou", "Jinkun Hao", "Tianyu Wang", "Yanhong Zeng", "Kecheng Zheng", "Xing Zhu", "Yujun Shen", "Zuxuan Wu"],
+    "published_at": "2026-12-23", "added_at": "2026-12-25", "status": "arXiv preprint",
+    "paper_url": "https://arxiv.org/abs/2612.39252", "project_url": "https://robbyant-research.github.io/Ego2Dex/", "code_url": "https://github.com/robbyant-research/Ego2Dex",
+    "summary_path": "papers/2026-12-25/ego2dex-human-robot-hand-latents.md", "ai_quality_score": 88,
+    "sources": ["https://arxiv.org/abs/2612.39252", "https://arxiv.org/html/2612.39252", "https://robbyant-research.github.io/Ego2Dex/", "https://github.com/robbyant-research/Ego2Dex"]
+  },
+  {
+    "id": "arxiv:2612.39639", "doi": "10.48550/arXiv.2612.39639",
+    "title": "TacSpace: Kinematic Hand-Cloud Querying with Spatial Tactile-Geometric Fusion for Contact-Rich Dexterous Manipulation",
+    "authors": ["Xingting Li", "Yifan Han", "Yue Yuan", "Wei Hou", "Han Liu", "Congsheng Xu", "Chuqiao Lyu", "Shoujie Li", "Wenbo Ding"],
+    "published_at": "2026-12-23", "added_at": "2026-12-25", "status": "arXiv preprint",
+    "paper_url": "https://arxiv.org/abs/2612.39639", "project_url": "https://tacspace2026.github.io/", "code_url": null,
+    "summary_path": "papers/2026-12-25/tacspace-hand-cloud-tactile-fusion.md", "ai_quality_score": 87,
+    "sources": ["https://arxiv.org/abs/2612.39639", "https://arxiv.org/html/2612.39639", "https://tacspace2026.github.io/"]
+  },
+  {
+    "id": "arxiv:2612.37516", "doi": "10.48550/arXiv.2612.37516",
+    "title": "RUA-Arena: Benchmarking Recursive Self-Improvement for Robot-Use Agents",
+    "authors": ["Xingwu Zhang", "Jingyi Zhang", "Yuxi Wei", "Fan Feng", "Duanyang Du", "Changxu Wei", "Zhiyu Zheng", "Dongzhou Cheng", "Xiaojuan Qi", "Jiangning Zhang", "Jiaxing Huang"],
+    "published_at": "2026-12-22", "added_at": "2026-12-25", "status": "arXiv preprint",
+    "paper_url": "https://arxiv.org/abs/2612.37516", "project_url": "https://xwzhang221.github.io/RUA-Arena/", "code_url": "https://github.com/xwzhang221/RUA-Arena",
+    "summary_path": "papers/2026-12-25/rua-arena-robot-agent-benchmark.md", "ai_quality_score": 84,
+    "sources": ["https://arxiv.org/abs/2612.37516", "https://arxiv.org/html/2612.37516", "https://xwzhang221.github.io/RUA-Arena/", "https://github.com/xwzhang221/RUA-Arena"]
   }
 ]

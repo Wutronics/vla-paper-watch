@@ -6,6 +6,11 @@
 
 | 收录日期 | 论文 | 来源 | 链接 | 一句话简介 |
 | --- | --- | --- | --- | --- |
+| 2026-12-25 | DexWLA: Scaling Embodied Foundation Models for Agentic Dexterous Manipulation | arXiv 预印本（91/100） | [arXiv:2612.35449](https://arxiv.org/abs/2612.35449) · [简介](papers/2026-12-25/dexwla-agentic-dexterous-manipulation.md) | 整合大规模第一视角视频、跨机器人轨迹与触觉示教，以分层代理驱动实时灵巧操作。 |
+| 2026-12-25 | Not Your Average Joe: Role-Guided Robot Acclimation at Deployment | arXiv 预印本（88/100） | [arXiv:2612.38641](https://arxiv.org/abs/2612.38641) · [简介](papers/2026-12-25/role-guided-robot-acclimation.md) | 用部署角色引导预任务探索和记忆筛选，在两种真机上提高场地适应任务完成率。 |
+| 2026-12-25 | Ego2Dex: Learning Dexterous Manipulation through Shared Human-Robot Hand Latents | arXiv 预印本（88/100） | [arXiv:2612.39252](https://arxiv.org/abs/2612.39252) · [简介](papers/2026-12-25/ego2dex-human-robot-hand-latents.md) | 以共享手部潜变量把人类第一视角动作迁移到多种灵巧手，并在五项真机任务验证。 |
+| 2026-12-25 | TacSpace: Kinematic Hand-Cloud Querying with Spatial Tactile-Geometric Fusion for Contact-Rich Dexterous Manipulation | arXiv 预印本（87/100） | [arXiv:2612.39639](https://arxiv.org/abs/2612.39639) · [简介](papers/2026-12-25/tacspace-hand-cloud-tactile-fusion.md) | 在手部几何锚点对齐三维视觉与触觉，使单个多任务策略完成六项接触操作。 |
+| 2026-12-25 | RUA-Arena: Benchmarking Recursive Self-Improvement for Robot-Use Agents | arXiv 预印本（84/100） | [arXiv:2612.37516](https://arxiv.org/abs/2612.37516) · [简介](papers/2026-12-25/rua-arena-robot-agent-benchmark.md) | 用练习、冻结、迁移协议和时效指标评测机器人代理自改进的跨场景泛化。 |
 | 2026-12-22 | Drift-WAM: Tailoring Video and Action Objectives for One-Step World-Action Models | arXiv 预印本（89/100） | [arXiv:2612.29867](https://arxiv.org/abs/2612.29867) · [简介](papers/2026-12-22/drift-wam-one-step-world-action.md) | 对齐单步视频特征并用 drifting 损失生成动作，在真机和 RoboTwin 兼顾成功率与低时延。 |
 | 2026-12-22 | Vision-Language Reward Models Confuse Near-Misses with Successes in Robot Manipulation | arXiv 预印本（录用待核实；85/100） | [arXiv:2612.30279](https://arxiv.org/abs/2612.30279) · [简介](papers/2026-12-22/near-miss-vision-language-reward-models.md) | 以任务成功边界构造临界失败，揭示视觉语言奖励模型对轻微失误的系统性漏判。 |
 | 2026-12-22 | TacFRS: Plug-in Flow Reversal for High-Frequency Tactile Revision of VLA Models | arXiv 预印本（84/100） | [arXiv:2612.30045](https://arxiv.org/abs/2612.30045) · [简介](papers/2026-12-22/tacfrs-tactile-revision-vla.md) | 冻结 VLA 并接入高频触觉动作修正，在四项真机接触任务上改善成功率。 |
